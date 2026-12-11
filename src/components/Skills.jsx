@@ -1,3 +1,4 @@
+import "../css/Skills.css";
 import {
   FaHtml5,
   FaCss3Alt,

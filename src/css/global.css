@@ -351,3 +351,28 @@ body::after {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+
+.primary-button {
+  position: relative;
+  z-index: 10;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    position: relative;
+    z-index: 5;
+  }
+
+  .hero-buttons {
+    position: relative;
+    z-index: 10;
+  }
+
+  .hero-image-area {
+    position: relative;
+  }
+}

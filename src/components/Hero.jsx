@@ -14,7 +14,7 @@ function Hero() {
   return (
     <section className="hero" id="home">
 
-      <div className="hero-glow"></div>
+      <div className="hero-glow" style={{ pointerEvents: "none", zIndex: -1 }}></div>
 
       <div className="container hero-container">
 
@@ -44,16 +44,33 @@ function Hero() {
 
           <div className="hero-buttons">
 
-            <a href="#projects" className="primary-button">
-              View My Projects
-              <FaArrowRight />
-            </a>
 
-            <a href="/cv.pdf" className="secondary-button">
-              Download CV
-              <FaDownload />
-            </a>
+<button
+  type="button"
+  className="primary-button"
+  onPointerDown={() => console.log("MOBILE POINTER DOWN")}
+  onClick={() => {
+    console.log("PROJECT BUTTON CLICKED");
 
+    document.getElementById("projects")?.scrollIntoView({
+      behavior: "auto",
+      block: "start",
+    });
+  }}
+>
+  View My Projects <FaArrowRight />
+</button>
+
+
+          
+           <a
+  href="/Phinehas-John-CV.pdf"
+  download="Phinehas-John-CV.pdf"
+  className="hero-btn secondary-btn"
+>
+  <FaDownload />
+  Download CV
+</a>
           </div>
 
           <div className="tech-stack">

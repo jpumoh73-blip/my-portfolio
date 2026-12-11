@@ -13,7 +13,7 @@ function Footer() {
         <div className="footer-brand">
 
           <div className="logo">
-            JP<span>.</span>
+            PJ<span>.</span>
           </div>
 
           <p>
