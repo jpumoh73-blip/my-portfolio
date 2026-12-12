@@ -30,7 +30,7 @@ const projects = [
     image: "/images/amazon-clone.jpg",
     title: "Mini Amazon Clone",
     type: "Ecommerce Website",
-    demo:"https://mini-amazon-clone.vercel.app",
+    demo:"https://mini-amazon-clone-teal.vercel.app",
     github:"https://github.com/jpumoh73-blip/mini-amazon-clone",
     tech: ["React", "JavaScript", "CSS"]
   }
