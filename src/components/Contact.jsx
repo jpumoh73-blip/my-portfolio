@@ -1,4 +1,4 @@
-
+import "../css/Contact.css";
 import { useState } from "react";
 import {
   FaWhatsapp,

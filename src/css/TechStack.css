@@ -346,3 +346,38 @@
     transform: none;
   }
 }
+
+
+/* =========================
+   FORCE TECHNOLOGY GRID - 2 COLUMNS
+========================= */
+
+section.tech-stack-section .tech-stack-container .tech-stack-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  gap: 22px !important;
+}
+
+section.tech-stack-section .tech-stack-container .tech-stack-grid .tech-item {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  section.tech-stack-section .tech-stack-container .tech-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  section.tech-stack-section .tech-stack-container .tech-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+}

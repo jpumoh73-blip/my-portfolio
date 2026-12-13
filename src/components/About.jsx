@@ -1,3 +1,4 @@
+import "../css/About.css";
 import { FaArrowRight } from "react-icons/fa6";
 
 function About() {

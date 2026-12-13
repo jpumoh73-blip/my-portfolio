@@ -309,3 +309,39 @@
     transition: none;
   }
 }
+
+
+/* CENTER SOCIAL LINKS */
+.contact-info .social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+.contact-info .social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+/* Center contact information */
+.contact-info {
+  text-align: center;
+}
+
+.contact-info .eyebrow,
+.contact-info h2,
+.contact-info p {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .contact-info .social-links {
+    gap: 12px;
+  }
+}

@@ -1,3 +1,4 @@
+import "../css/Services.css";
 import {
   FaCode,
   FaMobileScreenButton,

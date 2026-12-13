@@ -1,3 +1,4 @@
+import "../css/TechStack.css";
 import { motion } from "framer-motion";
 import {
   FaHtml5,

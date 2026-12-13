@@ -70,10 +70,10 @@
   line-height: 1.7;
 }
 
-/* Technology grid */
+/* Technology grid - TWO COLUMNS */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   align-items: stretch;
 }
@@ -98,7 +98,7 @@
   transition: all 0.35s ease;
 }
 
-/* Gradient border effect */
+/* Gradient border */
 .skills-grid .skill-card::before {
   content: "";
   position: absolute;
@@ -112,10 +112,15 @@
     rgba(56, 189, 248, 0.7)
   );
   -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
+  linear-gradient(#fff 0 0) content-box,
+  linear-gradient(#fff 0 0);
+
+mask:
+  linear-gradient(#fff 0 0) content-box,
+  linear-gradient(#fff 0 0);
+
+-webkit-mask-composite: xor;
+mask-composite: exclude;
   pointer-events: none;
 }
 
@@ -172,7 +177,7 @@
 /* Tablet */
 @media (max-width: 1050px) {
   .skills-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
   }
 
@@ -262,10 +267,15 @@
   }
 }
 
-/* Very small screens */
+/* Very small screens - KEEP TWO COLUMNS */
 @media (max-width: 350px) {
   .skills-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .skills-grid .skill-card {
+    padding: 12px 9px;
   }
 }
 
@@ -278,5 +288,27 @@
 
   .skills-grid .skill-card:hover {
     transform: none;
+  }
+}
+
+
+/* FORCE SKILLS GRID TO TWO COLUMNS */
+section.skills .container .skills-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  gap: 20px !important;
+}
+
+section.skills .container .skills-grid .skill-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 540px) {
+  section.skills .container .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }

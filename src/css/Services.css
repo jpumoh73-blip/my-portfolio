@@ -70,10 +70,9 @@
 ========================= */
 
 .services-grid {
-  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
-  align-items: stretch;
+  gap: 14px;
+  
 }
 
 /* =========================
@@ -272,5 +271,41 @@
 
   .services-grid .service-card:hover {
     transform: none;
+  }
+}
+
+
+/* FORCE TWO-COLUMN SERVICES GRID */
+section.services .services-container .services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  width: 100%;
+  gap: 20px;
+}
+
+section.services .services-grid .service-card {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+/* Small screens */
+@media (max-width: 540px) {
+  section.services .services-container .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px;
+  }
+
+  section.services .services-grid .service-card {
+    padding: 16px 12px;
+  }
+
+  section.services .services-grid .service-card h3 {
+    font-size: 14px;
+  }
+
+  section.services .services-grid .service-card > p {
+    font-size: 12px;
+    line-height: 1.5;
   }
 }

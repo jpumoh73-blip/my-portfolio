@@ -1,3 +1,4 @@
+import "../css/Navbar.css";
 import { useState } from "react";
 import {
   FaArrowUpRightFromSquare,
